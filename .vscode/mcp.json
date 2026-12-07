@@ -1,0 +1,14 @@
+{
+  "servers": {
+    "selva-financial-tools": {
+      "type": "stdio",
+      "command": "uv",
+      "args": [
+        "--directory",
+        "C:\\Users\\bubble\\Documents\\1Projects\\mcpserverpoc",
+        "run",
+        "server.py"
+      ]
+    }
+  }
+}

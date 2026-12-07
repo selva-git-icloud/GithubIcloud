@@ -1,0 +1,8 @@
+[project]
+name = "selva-financial-tools"
+version = "0.1.0"
+description = "MCP server exposing Selva financial tools"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp[cli]>=2.0.0",
+]
